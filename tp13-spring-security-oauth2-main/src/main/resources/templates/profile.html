@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil</title>
+</head>
+<body>
+    <h1>Profil utilisateur</h1>
+    <img th:if="${picture}" th:src="${picture}" alt="Photo de profil" width="96">
+    <p><strong>Nom:</strong> <span th:text="${name}">Nom</span></p>
+    <p><strong>Email:</strong> <span th:text="${email}">email@example.com</span></p>
+
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Se deconnecter</button>
+    </form>
+</body>
+</html>
